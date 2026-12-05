@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/">
+    <file>icons/stellarvm.svg</file>
+    <file>stellar.qss</file>
+    <file>icons/header.svg</file>
+    <file>icons/resize.svg</file>
+    <file alias="icons/about.png">icons/Stellar VM.png</file>
+  </qresource>
+</RCC>

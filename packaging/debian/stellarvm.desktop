@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Stellar VM
+Comment=Manage QEMU/KVM virtual machines
+Comment[es]=Administra máquinas virtuales QEMU/KVM
+Exec=stellarvm
+Icon=stellarvm
+Terminal=false
+Categories=System;Emulator;Utility;
+Keywords=virtual machine;vm;qemu;kvm;libvirt;
