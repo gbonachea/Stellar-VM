@@ -14,18 +14,6 @@ sudo apt install ./build/packages/stellarvm_0.1.0_amd64.deb
 
 Abre **Stellar VM** desde el menú del escritorio o ejecuta `stellarvm`. El paquete se generó en Ubuntu 26.04; en versiones anteriores de Debian, Ubuntu o Linux Mint puede ser necesario compilar localmente para usar las bibliotecas de esa distribución.
 
-### Versión portable
-
-```bash
-./portable/StellarVM-linux-x86_64/stellarvm
-```
-
-Puedes mover la carpeta [StellarVM-linux-x86_64](portable/StellarVM-linux-x86_64/) completa. Usa el lanzador `stellarvm` de la raíz de esa carpeta: configura las bibliotecas, los plugins Qt y el `qemu-img` incluidos.
-
-El portable necesita una sesión gráfica y usa **libvirt y QEMU/KVM del anfitrión** para ejecutar las VMs. En sistemas con APT, el lanzador ofrece instalar los paquetes que falten; la autorización se solicita mediante PolicyKit y requiere un agente gráfico activo. Para comprobar los requisitos manualmente:
-
-```bash
-./portable/StellarVM-linux-x86_64/comprobar-dependencias.sh
 ```
 
 ## Uso básico
