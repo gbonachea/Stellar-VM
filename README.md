@@ -9,7 +9,7 @@ Stellar VM es un administrador gráfico de máquinas virtuales para GNU/Linux. E
 Desde la raíz del proyecto, instala el [paquete amd64](/releases/stellarvm_0.1.0_amd64.deb):
 
 ```bash
-sudo apt install ./build/packages/stellarvm_0.1.0_amd64.deb
+sudo apt install ./releases/stellarvm_0.1.0_amd64.deb
 ```
 
 Abre **Stellar VM** desde el menú del escritorio o ejecuta `stellarvm`. El paquete se generó en Ubuntu 26.04; en versiones anteriores de Debian, Ubuntu o Linux Mint puede ser necesario compilar localmente para usar las bibliotecas de esa distribución.
